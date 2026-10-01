@@ -49,6 +49,7 @@ captures/
 .idea/deploymentTargetSelector.xml
 .idea/migrations.xml
 .idea/deviceManager.xml
+.kotlin
 
 # Android Studio 3 in .gitignore file.
 .idea/caches
